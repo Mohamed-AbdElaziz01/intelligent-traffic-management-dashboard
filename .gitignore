@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.db
+.env
+# Terraform
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/crash.log
+# Secrets
+*.pem
+*.key

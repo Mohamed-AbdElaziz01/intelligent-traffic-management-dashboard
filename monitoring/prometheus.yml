@@ -1,0 +1,7 @@
+global:
+  scrape_interval: 15s
+
+scrape_configs:
+  - job_name: "traffic-api"
+    static_configs:
+      - targets: ["traffic-api:5000"]
